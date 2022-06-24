@@ -1,0 +1,14 @@
+{
+  "name": "@create-web3/foundry",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "scripts": {
+    "chain": "anvil",
+    "compile": "forge build",
+    "test": "forge test",
+    "clean": "forge clean"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}

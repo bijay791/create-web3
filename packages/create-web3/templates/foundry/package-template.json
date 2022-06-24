@@ -6,7 +6,8 @@
   "scripts": {
     "chain": "anvil",
     "compile": "forge build",
-    "test": "forge test"
+    "test": "forge test",
+    "clean": "forge clean"
   },
   "devDependencies": {},
   "dependencies": {}
